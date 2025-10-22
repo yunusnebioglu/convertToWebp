@@ -1,0 +1,17 @@
+{
+  "name": "convert-to-webp",
+  "version": "1.0",
+  "private": false,
+  "author": "Yunus Emre Nebioğlu",
+  "description": "Converting images to WebP format.",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yunusnebioglu/convertToWebp.git"
+  },
+  "scripts": {
+    "webp": "node convertToWebp.js"
+  },
+  "dependencies": {
+    "sharp": "^0.34.4"
+  }
+}

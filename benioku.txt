@@ -1,0 +1,4 @@
+1- konsolu aç
+2- cd <dosya yolu>
+3- npm i
+4- npm run webp
